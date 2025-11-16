@@ -1,5 +1,3 @@
-# 🔐 How to Bake a Custom LND Macaroon for lnSwitchboard
-
 Some features require a macaroon with specific permissions. Follow this guide to create a macaroon that can:
 
 * **Create invoices** (invoices:write) 
