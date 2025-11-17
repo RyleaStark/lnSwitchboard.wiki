@@ -53,6 +53,8 @@ Select the full output and copy it to your clipboard.
 ### 7. Paste Into lnSwitchboard
 
 Open lnSwitchboard Settings and paste it into the macaroon field.
+<img width="1105" height="650" alt="image" src="https://github.com/user-attachments/assets/f6319267-28a4-4b16-b1de-1196244b5c35" />
+
 
 ### ✅ You're Done!
 
