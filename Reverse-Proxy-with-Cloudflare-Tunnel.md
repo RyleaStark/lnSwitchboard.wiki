@@ -27,7 +27,7 @@ You're basically saying:
 
 > "Hey Cloudflare, when someone asks for my Lightning Address or Nostr file, send them to my Umbrel app."
 
-### 🔹 a) LNURLp / Lightning Address
+#### LNURLp / Lightning Address
 
 If your Cloudflare Tunnel runs on another device, replace `lnswitchboard_app_1` with your **Umbrel LAN IP**.
 
@@ -35,7 +35,7 @@ If your Cloudflare Tunnel runs on another device, replace `lnswitchboard_app_1` 
 
 ---
 
-### 🔹 b) Nostr Verification
+####Nostr Verification
 
 Same idea — just a different path.
 
