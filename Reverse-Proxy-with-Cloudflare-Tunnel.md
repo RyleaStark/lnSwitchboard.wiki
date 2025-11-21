@@ -35,7 +35,7 @@ If your Cloudflare Tunnel runs on another device, replace `lnswitchboard_app_1` 
 
 ---
 
-####Nostr Verification
+#### Nostr Verification
 
 Same idea — just a different path.
 
