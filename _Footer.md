@@ -1,0 +1,1 @@
+© 2025 [Rylea Stark](https://github.com/RyleaStark) · Tip sats ❤️ [lnswitchboard+tips@bigbones.net](lnurlp://lnswitchboard+tips@bigbones.net)
