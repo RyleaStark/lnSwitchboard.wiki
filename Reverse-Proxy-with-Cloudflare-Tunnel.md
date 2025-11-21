@@ -21,7 +21,7 @@ Think of Cloudflare as the mailbox for your domain.
 
 ---
 
-### 2. Create a "Route" (This tells Cloudflare where to send requests)
+### 2. Create a "Published Application Route" (This tells Cloudflare where to send requests)
 
 You're basically saying:
 
