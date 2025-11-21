@@ -45,7 +45,7 @@ If your Cloudflare Tunnel runs on another device, replace `lnswitchboard_app_1` 
 
 ---
 
-## 🎉 All Done!
+## 🎉 You're Done!
 
 You’re now serving **Lightning Addresses** and **Nostr identity** through Cloudflare Tunnel — safely and privately.
 
