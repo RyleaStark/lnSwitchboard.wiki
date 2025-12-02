@@ -90,3 +90,52 @@ All fields are JSON strings or numbers, so they’re easy to parse in any langua
 - **Secure the endpoint:** keep it behind HTTPS, randomize the URL, or add filters on your reverse proxy to reject POST requests that do not contain the correct headers.
 
 Once you’ve set a webhook on an address, every settled payment (tags included) will trigger this payload. That’s all there is to it, doorbell rung, automation triggered. Have fun!
+
+## NGINX Example: Securing Your Webhook Endpoint
+
+```bash
+    location = /events/lnswitchboard/settle {
+
+        # Require POST method
+        if ($request_method != POST) {
+            return 405;
+        }
+
+        # Required headers must exist
+        if ($http_x_lnswitchboard_address_id = "") {
+            return 400;
+        }
+
+        if ($http_x_lnswitchboard_version = "") {
+            return 400;
+        }
+
+        if ($http_x_lnswitchboard_event = "") {
+            return 400;
+        }
+
+        if ($http_user_agent = "") {
+            return 400;
+        }
+
+        # Ensure x-lnswitchboard-version >= 0.1.2
+        if ($http_x_lnswitchboard_version < "0.1.2") {
+            return 426;  # Upgrade Required
+        }
+
+        # Enforce correct event type
+        if ($http_x_lnswitchboard_event != "payment.settled") {
+            return 403;
+        }
+
+        # Optional: enforce minimal user-agent format
+        if ($http_user_agent !~ "^lnSwitchboard\/") {
+            return 403;
+        }
+
+        # ---- PROXY TO BACKEND ----
+        proxy_pass http://127.0.0.1:222;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    }
+```
