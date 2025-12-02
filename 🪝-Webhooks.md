@@ -23,7 +23,7 @@ X-LnSwitchboard-Address-Id: 6b28d3c6-2cf5-4c87-97d6-0a9d38b2df2c
 {
   "event": "payment.settled",
   "source": "lnswitchboard",
-  "version": "1.6.3",
+  "version": "0.1.2",
   "address_id": "6b28d3c6-2cf5-4c87-97d6-0a9d38b2df2c",
   "ln_address": "pay+alice@testserver",
   "local_part": "pay",
