@@ -1,4 +1,4 @@
-Think of a webhook as a doorbell for your other apps. Every time a Lightning payment settles for a handle you’ve attached a webhook to, lnSwitchboard rings that bell by sending a tiny JSON package to each URL you list. Your downstream service can then celebrate, update a database, send a DM, or whatever automation you dream up.
+Think of a webhook as a doorbell for your other apps. Every time a Lightning payment settles for a handle you’ve attached a webhook to, lnSwitchboard rings that bell by sending a tiny JSON package to each URL you list. Your downstream service can then celebrate, update a database, send a DM, or whatever automation you dream up. (Works great with n8n!)
 
 ## When we send it
 
