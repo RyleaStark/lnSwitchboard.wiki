@@ -6,7 +6,7 @@ Think of a webhook as a doorbell for your other apps. Every time a Lightning pay
 2. The invoice settles on your Lightning node.
 3. Our background worker looks up the matching override, finds every webhook URL you configured, and POSTs the payload below to each one.
 
-If anything goes wrong (timeout, 4xx/5xx), we log the failure and will retry 5 times over a 10 minute period.
+If anything goes wrong (timeout, 4xx/5xx), we log the failure and will retry 5 times over a 10 minute period. (You can adjust the retry behaviour in settings).
 
 ## Example payload
 
